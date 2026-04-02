@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sonal\\Downloads\\BookLending\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|LibraryApi\\LibraryApi.csproj|c:\\users\\sonal\\downloads\\booklending\\backend\\libraryapi\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\services\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|LibraryApi\\LibraryApi.csproj|c:\\users\\sonal\\downloads\\booklending\\backend\\libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|LibraryApi\\LibraryApi.csproj|c:\\users\\sonal\\downloads\\booklending\\backend\\libraryapi\\libraryapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0001-0001-0001-000000000001}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\libraryapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\sonal\\Downloads\\BookLending\\backend\\LibraryApi\\Services\\BookService.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Services\\BookService.cs",
+              "ToolTip": "C:\\Users\\sonal\\Downloads\\BookLending\\backend\\LibraryApi\\Services\\BookService.cs",
+              "RelativeToolTip": "LibraryApi\\Services\\BookService.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAlwBkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:55:37.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "C:\\Users\\sonal\\Downloads\\BookLending\\backend\\LibraryApi\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\BooksController.cs",
+              "ToolTip": "C:\\Users\\sonal\\Downloads\\BookLending\\backend\\LibraryApi\\Controllers\\BooksController.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\BooksController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wC4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T12:51:10.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibraryApi",
+              "DocumentMoniker": "C:\\Users\\sonal\\Downloads\\BookLending\\backend\\LibraryApi\\LibraryApi.csproj",
+              "RelativeDocumentMoniker": "LibraryApi\\LibraryApi.csproj",
+              "ToolTip": "C:\\Users\\sonal\\Downloads\\BookLending\\backend\\LibraryApi\\LibraryApi.csproj",
+              "RelativeToolTip": "LibraryApi\\LibraryApi.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-01T12:51:06.757Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

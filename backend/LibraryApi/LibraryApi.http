@@ -1,0 +1,38 @@
+@base = http://localhost:5000/api
+
+### Get all books
+GET {{base}}/books
+
+### Search by title
+GET {{base}}/books?search=clean
+
+### Filter available only
+GET {{base}}/books?available=true
+
+### Add a book
+POST {{base}}/books
+Content-Type: application/json
+
+{
+  "title": "A Philosophy of Software Design",
+  "owner": "Frank"
+}
+
+### Borrow a book (replace {id} with a real guid from GET response)
+PATCH {{base}}/books/{id}/availability
+Content-Type: application/json
+
+{
+  "isAvailable": false
+}
+
+### Return a book
+PATCH {{base}}/books/{id}/availability
+Content-Type: application/json
+
+{
+  "isAvailable": true
+}
+
+### Delete a book
+DELETE {{base}}/books/{id}
